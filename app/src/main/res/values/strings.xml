@@ -1,0 +1,181 @@
+<resources>
+    <string name="app_name">Way Gooo</string>
+    <string name="brand_wordmark">WAY GOOO</string>
+    <string name="brand_tagline">ONE APP. EVERY MOVE.</string>
+    <string name="brand_country_badge">INDIA</string>
+
+    <!-- Splash -->
+    <string name="splash_logo_content_description">WAY GOOO emblem</string>
+    <string name="splash_initializing">Preparing your mobility hub…</string>
+
+    <!-- Login -->
+    <string name="login_hero_content_description">WAY GOOO India mobility network featuring scooter, cab, parcel van, and cargo truck</string>
+    <string name="login_welcome_title">Welcome to WAY GOOO</string>
+    <string name="login_welcome_subtitle">Rides, parcels, interstate freight, and house shifting — all in one Indian super-app.</string>
+    <string name="login_mobile_label">Mobile Number</string>
+    <string name="login_mobile_placeholder">98765 43210</string>
+    <string name="login_country_code">+91</string>
+    <string name="login_country_code_content_description">India country code plus nine one</string>
+    <string name="login_continue_button">Continue</string>
+    <string name="login_sending_otp">Sending verification code…</string>
+    <string name="login_terms_prefix">By continuing, you agree to WAY GOOO\'s </string>
+    <string name="login_terms_link">Terms of Service</string>
+    <string name="login_terms_and"> and </string>
+    <string name="login_privacy_link">Privacy Policy</string>
+    <string name="login_terms_suffix">.</string>
+    <string name="login_clear_number_cd">Clear mobile number</string>
+    <string name="login_theme_toggle_cd">Switch colour theme</string>
+    <string name="login_auth_mode_dev_badge">Dev Testing Mode</string>
+    <string name="login_auth_mode_info_cd">Authentication provider details</string>
+    <string name="login_auth_mode_dialog_title">Authentication Configuration</string>
+    <string name="login_auth_mode_dialog_body">WAY GOOO is currently running in Development Testing Mode because no live SMS OTP gateway or Firebase Phone Authentication backend has been linked yet.\n\nEach sign-in generates a fresh random 6-digit OTP on-device with expiry and attempt limits. No OTP is hardcoded. In Stage 12, this provider swaps cleanly to a production SMS / Firebase backend without changing UI screens.</string>
+    <string name="login_dialog_close">Got it</string>
+
+    <!-- Mobile Validation Errors -->
+    <string name="error_mobile_empty">Enter your 10-digit Indian mobile number.</string>
+    <string name="error_mobile_length">Mobile number must be 10 digits.</string>
+    <string name="error_mobile_prefix">Indian mobile numbers start with 6, 7, 8, or 9.</string>
+
+    <!-- OTP Verification -->
+    <string name="otp_screen_title">Verify your mobile</string>
+    <string name="otp_sent_to">Enter the 6-digit verification code sent to</string>
+    <string name="otp_change_number">Change number</string>
+    <string name="otp_back_cd">Go back to mobile login</string>
+    <string name="otp_verify_button">Verify &amp; Continue</string>
+    <string name="otp_verifying">Verifying code…</string>
+    <string name="otp_resend_label">Didn\'t receive the code?</string>
+    <string name="otp_resend_action">Resend OTP</string>
+    <string name="otp_resend_countdown">Resend in 00:%02d</string>
+    <string name="otp_dev_banner_title">Development Testing Mode</string>
+    <string name="otp_dev_banner_subtitle">No live SMS gateway configured. Session code generated dynamically:</string>
+    <string name="otp_dev_autofill">Fill code</string>
+    <string name="otp_digit_box_cd">OTP digit %1$d of 6</string>
+    <string name="error_otp_incomplete">Enter all 6 digits of your verification code.</string>
+
+    <!-- Legal Sheets -->
+    <string name="legal_terms_title">Terms of Service</string>
+    <string name="legal_terms_summary">WAY GOOO connects customers across India with independent passenger Captains, parcel couriers, goods fleet operators, and household relocation partners.\n\n• Transparent Estimates: Displayed fares and relocation quotes break down base charges, road distance, add-on services, tolls, and applicable taxes clearly.\n• Prohibited Items: Hazardous, illegal, flammable, or restricted items are strictly prohibited on parcel, goods, and shifting bookings.\n• Loyalty &amp; Offers: First-ride-free promotions and the 100-ride loyalty milestone are validated against completed, non-cancelled passenger trips.\n• Legal Compliance Notice: Commercial transport permits, GST invoices, and e-way bills apply per Indian Motor Vehicles Act regulations once live partner operations launch.</string>
+    <string name="legal_privacy_title">Privacy Policy</string>
+    <string name="legal_privacy_summary">Your privacy and trip safety come first at WAY GOOO.\n\n• Mobile Authentication: Your +91 mobile number is used strictly for booking identity, OTP verification, trip safety notifications, and receipt delivery.\n• Location Access: GPS location is requested only when needed for pickup confirmation, route estimation, and live trip tracking.\n• Payment Safety: WAY GOOO never stores raw credit or debit card numbers on-device.\n• Account Control: You can request profile updates or permanent account deletion at any time from your Profile settings.</string>
+    <string name="legal_sheet_dismiss">Close</string>
+
+    <!-- Stage 1 Home Shell -->
+    <string name="home_stage1_greeting">Signed in to WAY GOOO</string>
+    <string name="home_stage1_ready_badge">Stage 1 Foundation Active</string>
+    <string name="home_stage1_subtitle">Authentication, brand identity, adaptive themes, and navigation are active. Stage 2 will unlock the interactive map, search bar, and booking hub right here.</string>
+    <string name="home_stage1_account_label">Verified Mobile</string>
+    <string name="home_stage1_auth_mode_label">Auth Provider</string>
+    <string name="home_stage1_theme_label">Appearance</string>
+    <string name="home_stage1_pillars_heading">WAY GOOO Mobility Pillars</string>
+    <string name="home_stage1_sign_out">Sign Out</string>
+    <string name="home_stage1_theme_system">System</string>
+    <string name="home_stage1_theme_light">Light</string>
+    <string name="home_stage1_theme_dark">Dark</string>
+    <string name="pillar_rides_title">Passenger Rides</string>
+    <string name="pillar_rides_desc">Bike, Auto, Cabs, Rentals &amp; Outstation</string>
+    <string name="pillar_parcel_title">Send a Parcel</string>
+    <string name="pillar_parcel_desc">Bike &amp; Auto intracity express courier</string>
+    <string name="pillar_goods_title">Goods Transport</string>
+    <string name="pillar_goods_desc">Mini trucks to interstate trailers</string>
+    <string name="pillar_shifting_title">House Shifting</string>
+    <string name="pillar_shifting_desc">1–4 BHK complete packing &amp; relocation</string>
+    <string name="pillar_offers_title">Offers &amp; Promos</string>
+    <string name="pillar_offers_desc">First ride free &amp; seasonal savings</string>
+    <string name="pillar_rewards_title">100-Ride Rewards</string>
+    <string name="pillar_rewards_desc">100 eligible rides unlock 2 free rides</string>
+    <string name="stage_badge_upcoming">Stage %1$d</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_bookings">My Bookings</string>
+    <string name="nav_offers">Offers</string>
+    <string name="nav_rewards">Rewards</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Stage 2 Home Header & Search -->
+    <string name="home_notifications_cd">Notifications</string>
+    <string name="home_profile_cd">Open profile</string>
+    <string name="home_search_prompt">Where do you want to go?</string>
+    <string name="home_pickup_label">Pickup</string>
+    <string name="home_destination_label">Destination</string>
+    <string name="home_stop_label">Stop %1$d</string>
+    <string name="home_add_stop">Add stop</string>
+    <string name="home_remove_stop_cd">Remove stop</string>
+    <string name="home_use_current_location">Use current GPS location</string>
+    <string name="home_locating_gps">Locating your GPS position…</string>
+    <string name="home_gps_permission_needed">Allow location access to detect your pickup point automatically.</string>
+    <string name="home_gps_grant_permission">Allow GPS</string>
+    <string name="home_confirm_pickup">Confirm pickup</string>
+    <string name="home_pickup_confirmed">Pickup confirmed</string>
+    <string name="home_edit_address">Edit address</string>
+    <string name="home_drag_map_hint">Drag map to fine-tune pickup pin</string>
+    <string name="home_recenter_gps_cd">Recenter map to GPS location</string>
+    <string name="home_zoom_in_cd">Zoom in map</string>
+    <string name="home_zoom_out_cd">Zoom out map</string>
+    <string name="home_expand_map_cd">Toggle expanded map view</string>
+    <string name="home_no_live_fleet_notice">Nearby vehicles appear only when live partner GPS is connected.</string>
+    <string name="home_services_heading">Choose a service</string>
+    <string name="home_route_preview_title">Road Route Preview</string>
+    <string name="home_route_calculating">Calculating India road route…</string>
+    <string name="home_route_live_osrm">Road distance via OpenStreetMap routing</string>
+    <string name="home_route_offline_fallback">Estimated road distance (offline highway factor)</string>
+    <string name="home_clear_route">Clear route</string>
+
+    <!-- Location Search Modal -->
+    <string name="search_screen_title_pickup">Select Pickup Location</string>
+    <string name="search_screen_title_destination">Where do you want to go?</string>
+    <string name="search_screen_title_stop">Add Stop %1$d</string>
+    <string name="search_input_placeholder">City, state, street, area, or 6-digit PIN</string>
+    <string name="search_clear_cd">Clear search</string>
+    <string name="search_back_cd">Close location search</string>
+    <string name="search_tab_recent">Recent</string>
+    <string name="search_tab_saved">Saved</string>
+    <string name="search_tab_favourites">Favourites</string>
+    <string name="search_popular_corridors">Popular India Corridors</string>
+    <string name="search_empty_recent">Your recent India searches will appear here.</string>
+    <string name="search_empty_saved">Save Home or Work addresses for one-tap booking.</string>
+    <string name="search_empty_favourites">Star any location to save it as a favourite.</string>
+    <string name="search_save_home">Set as Home</string>
+    <string name="search_save_work">Set as Work</string>
+    <string name="search_toggle_fav_cd">Toggle favourite location</string>
+    <string name="search_searching_india">Searching across India…</string>
+
+    <!-- Manual Address Correction -->
+    <string name="manual_address_title">Refine Pickup Address</string>
+    <string name="manual_address_subtitle">Add flat, building, landmark, or correct street details for your pinned GPS point.</string>
+    <string name="manual_address_line1_label">House / Flat / Shop &amp; Street</string>
+    <string name="manual_address_landmark_label">Landmark (optional)</string>
+    <string name="manual_address_city_label">City &amp; State</string>
+    <string name="manual_address_pincode_label">6-digit PIN Code</string>
+    <string name="manual_address_save">Save Pickup Address</string>
+
+    <!-- Home Service Category Titles -->
+    <string name="service_book_ride">Book a Ride</string>
+    <string name="service_book_ride_sub">Bike, Auto, Cab &amp; Outstation</string>
+    <string name="service_send_parcel">Send a Parcel</string>
+    <string name="service_send_parcel_sub">Bike &amp; Auto Express</string>
+    <string name="service_goods_transport">Goods Transport</string>
+    <string name="service_goods_transport_sub">Mini to Interstate Trucks</string>
+    <string name="service_house_shifting">House Shifting</string>
+    <string name="service_house_shifting_sub">1–4 BHK Full Relocation</string>
+    <string name="service_offers">Offers</string>
+    <string name="service_offers_sub">First Ride Free &amp; Promos</string>
+    <string name="service_rewards">Rewards</string>
+    <string name="service_rewards_sub">100 Rides = 2 Free</string>
+
+    <!-- Notifications & Tabs -->
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty_title">No live trip alerts yet</string>
+    <string name="notifications_empty_body">Booking confirmations, Captain arrival updates, parcel scans, truck assignments, and unlocked vouchers will appear here once push notifications and bookings are active.</string>
+    <string name="bookings_tab_rides">Passenger Rides</string>
+    <string name="bookings_tab_parcels">Parcel Deliveries</string>
+    <string name="bookings_tab_goods">Goods Transport</string>
+    <string name="bookings_tab_shifting">House Shifting</string>
+    <string name="bookings_empty_title">No bookings in this category yet</string>
+    <string name="bookings_empty_body">Select a pickup and destination on the Home tab to prepare your route. Full booking checkout unlocks in Stages 3–8.</string>
+    <string name="offers_hero_title">First Eligible Ride Free</string>
+    <string name="offers_hero_body">New customer eligibility and promo code redemptions are verified server-side to prevent duplicate-account misuse. Full redemption activates in Stage 9.</string>
+    <string name="rewards_counter_headline">0 / 100 RIDES COMPLETED</string>
+    <string name="rewards_counter_sub">100 MORE RIDES TO UNLOCK 2 FREE RIDES</string>
+    <string name="rewards_rules_body">Eligible completed Bike, Auto, Car, and Premium Car rides earn 1 loyalty token each. Cancelled, failed, parcel, goods, and house-shifting bookings do not count toward this counter.</string>
+</resources>

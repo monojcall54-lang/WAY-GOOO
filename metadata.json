@@ -1,0 +1,6 @@
+{
+  "name": "Way Gooo",
+  "description": "One app for every move across India: rides, parcel delivery, local and interstate goods transport, and complete house shifting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
